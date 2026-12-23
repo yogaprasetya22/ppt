@@ -2,33 +2,33 @@
    THEME TOKENS — Editorial Lavender & Deep Aubergine
    Matches the exact boutique agency / proposal template:
    - Canvas: Crisp Pure White (#FFFFFF)
-   - Accent Tint: Soft Pastel Lavender (#D5C4F7)
-   - Primary Ink: Deep Midnight Plum (#190928)
-   - Muted Ink: Rich Plum Slate (#5D4B70)
-   - High Contrast Dark: Royal Aubergine (#2B0B38)
+   - Accent Tint: Soft Pastel Lavender (#F1FAFF)
+   - Primary Ink: Deep Midnight Plum (#181C32)
+   - Muted Ink: Rich Plum Slate (#5E6278)
+   - High Contrast Dark: Royal Aubergine (#1B1E24)
    =================================================================== */
 :root {
   /* Surfaces */
-  --bg: #ece5f8;
+  --bg: #EFF2F5;
   --bg-grad-1: transparent;
   --bg-grad-2: transparent;
   --surface: #ffffff;
-  --surface-2: #d8c7f8;
-  --surface-dark: #2b0b38;
+  --surface-2: #F1FAFF;
+  --surface-dark: #1E1E2D;
 
   /* Ink */
-  --fg: #190928;
-  --fg-muted: #5d4b70;
-  --fg-faint: #8e7b9e;
+  --fg: #181C32;
+  --fg-muted: #5E6278;
+  --fg-faint: #A1A5B7;
 
   /* Hairlines */
-  --hair: rgba(90, 50, 130, 0.14);
-  --hair-2: rgba(90, 50, 130, 0.08);
+  --hair: rgba(24, 28, 50, 0.14);
+  --hair-2: rgba(24, 28, 50, 0.08);
 
   /* Accent */
-  --primary: #2b0b38;
-  --accent: #2b0b38;
-  --accent-tint: #d8c7f8;
+  --primary: #009EF7;
+  --accent: #009EF7;
+  --accent-tint: #F1FAFF;
   --accent-ink: #ffffff;
 
   /* Radius */
@@ -37,7 +37,7 @@
   --radius-lg: 24px;
 
   /* Depth */
-  --shadow: 0 16px 40px -12px rgba(40, 10, 60, 0.1);
+  --shadow: 0 16px 40px -12px rgba(24, 28, 50, 0.1);
   --glow: none;
 
   /* Type */

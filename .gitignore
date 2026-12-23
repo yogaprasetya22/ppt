@@ -9,3 +9,5 @@ dist
 public/screenshots/slide-deck-preview-*
 public/screenshots/t
 /screenshots
+tools/.fish-profile/
+tools/audio/

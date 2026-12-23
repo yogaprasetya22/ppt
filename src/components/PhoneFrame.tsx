@@ -20,10 +20,10 @@ export default function PhoneFrame({
         display: 'inline-flex',
         flexDirection: 'column',
         borderRadius: '30px',
-        border: '3px solid #2b0b38',
-        background: '#190928',
+        border: '3px solid #1B1E24',
+        background: '#181C32',
         boxShadow:
-          '0 20px 45px -10px rgba(40, 10, 60, 0.2), 0 0 0 1px rgba(90, 50, 130, 0.1)',
+          '0 20px 45px -10px rgba(24, 28, 50, 0.2), 0 0 0 1px rgba(24, 28, 50, 0.1)',
         overflow: 'hidden',
         maxWidth: 260,
         width: '100%',
@@ -35,7 +35,7 @@ export default function PhoneFrame({
       <div
         style={{
           height: 22,
-          background: '#190928',
+          background: '#181C32',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -65,7 +65,7 @@ export default function PhoneFrame({
       <div
         style={{
           height: 14,
-          background: '#190928',
+          background: '#181C32',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
